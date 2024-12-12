@@ -12,10 +12,10 @@ Ce wiki est là pour :
 - Répondre aux questions fréquemment posées
 - Permettre à toute personne intéressée de contribuer au projet
 
-## 🚀 **Commencez ici**  
+## 🚀 **Sommaire**  
 1. **[Fonctionnalités principales](https://)** : Découvrez tout ce que le bot peut faire  
 2. **[Installation et configuration](https://)** : Apprenez à mettre en place le bot sur votre propre serveur
 3. **[FAQ](https://)** : Consultez les réponses aux questions fréquentes 
 4. **[Contribuer](https://)** : Découvrez comment participer au projet 
 
-### 👨‍💻 Développé avec passion par **Minilan**, futur étudiant de **WebTech INSTITUTE**
+**👨‍💻 Développé avec passion par Minilan, futur étudiant de WebTech INSTITUTE**
