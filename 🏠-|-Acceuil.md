@@ -17,5 +17,3 @@ Ce wiki est là pour :
 2. **[Installation et configuration](https://)** : Apprenez à mettre en place le bot sur votre propre serveur
 3. **[FAQ](https://)** : Consultez les réponses aux questions fréquentes 
 4. **[Contribuer](https://)** : Découvrez comment participer au projet 
-
-**👨‍💻 Développé avec passion par Minilan, futur étudiant de WebTech INSTITUTE**
