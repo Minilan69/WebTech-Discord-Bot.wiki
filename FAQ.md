@@ -9,7 +9,7 @@ Le bot est conçu pour automatiser certaines tâches sur le serveur Discord **We
 Pour le moment uniquement réservées aux administrateurs
 
 ## **3️⃣ Comment signaler un problème avec le bot ?**  
-Si tu rencontres un bug ou un problème, contacte **Minilan** directement ou crée une `issue` sur Github
+Si tu rencontres un bug ou un problème, contacte **Minilan** directement ou crée une **Issue** sur Github
 
 ## **4️⃣ Le bot est-il adapté à d'autres serveurs ?**  
 Non, ce bot a été spécialement conçu pour répondre aux besoins du serveur Discord de **WebTech INSTITUTE**  
