@@ -9,13 +9,13 @@ En participant au développement du bot, tu peux :
 ## **👣 Comment contribuer ?**  
 
 **1️⃣ Forker le projet**  
-- Accède au [[dépôt GitHub](https://chatgpt.com/c/lien_du_repo)](lien_du_repo)
+- Accède au [dépôt GitHub](https://github.com/Minilan69/WebTech-Discord-Bot)
 - Clique sur le bouton **Fork** pour créer une copie du projet dans ton propre compte 
 
 **2️⃣ Apporter tes modifications**  
 - Clone le dépôt forké sur ton ordinateur :  
   ```bash  
-  git clone https://github.com/ton-utilisateur/nom-du-repo.git  
+  git clone https://github.com/Minilan69/WebTech-Discord-Bot.git 
   ```  
 - Crée une branche pour tes changements :  
   ```bash  
