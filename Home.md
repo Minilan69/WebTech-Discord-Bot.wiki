@@ -1,5 +1,3 @@
-# 🎉 Bienvenue sur le Wiki du Bot Discord WebTech INSTITUTE  
-
 Bienvenue dans l’espace dédié à tout ce qui concerne le **Bot Discord WebTech INSTITUTE** ! Ce bot a été conçu pour offrir une expérience fluide, professionnelle et engageante aux utilisateurs du serveur Discord de **WebTech INSTITUTE**, tout en reflétant les valeurs et l’ambition de l’école 
 
 ## 🌟 **Qu’est-ce que ce bot ?**  
