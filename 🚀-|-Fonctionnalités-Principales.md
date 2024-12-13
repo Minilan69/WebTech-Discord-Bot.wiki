@@ -1,5 +1,3 @@
-# 🚀 Fonctionnalités principales
-
 Bienvenue sur la page dédiée aux fonctionnalités du bot Discord conçu pour le serveur **WebTech INSTITUTE** ! 🎉  
 Découvrez les outils et services qu’il propose pour améliorer l’organisation et l’expérience utilisateur sur le serveur.
 
