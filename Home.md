@@ -11,7 +11,7 @@ Ce wiki est là pour :
 - Permettre à toute personne intéressée de contribuer au projet
 
 ## 🚀 **Sommaire**  
-1. **[Fonctionnalités principales](https://github.com/Minilan69/WebTech-Discord-Bot/wiki/%F0%9F%9A%80-%7C-Fonctionnalit%C3%A9s-Principales)** : Découvrez tout ce que le bot peut faire  
+1. **[Fonctionnalités principales](https://github.com/Minilan69/WebTech-Discord-Bot/wiki/Fonctionnalit%C3%A9s-Principales)** : Découvrez tout ce que le bot peut faire  
 2. **[Commandes](https://github.com/Minilan69/WebTech-Discord-Bot/wiki/Commandes)** : Liste des commandes disponibles et leurs utilisations
 3. **[FAQ](https://)** : Consultez les réponses aux questions fréquentes 
 4. **[Contribuer](https://)** : Découvrez comment participer au projet 
