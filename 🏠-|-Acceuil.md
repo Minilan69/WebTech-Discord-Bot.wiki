@@ -6,6 +6,6 @@ Le Bot Discord WebTech INSTITUTE est un outil spécialement développé pour gé
 ## 🔍 **À quoi sert ce wiki ?**  
 Ce wiki est là pour :  
 - Expliquer les fonctionnalités du bot
-- Fournir des guides pour l’installation, la configuration et l’utilisation 
+- Fournir un guide pour les commandes
 - Répondre aux questions fréquemment posées
 - Permettre à toute personne intéressée de contribuer au projet
