@@ -23,8 +23,4 @@ Des outils simples pour les modérateurs et administrateurs
 
 ## **🧩 Et plus encore...**  
 De nombreuses autres fonctionnalités seront ajoutées au fil du temps, en fonction des besoins et des retours des utilisateurs
-- 🔍 Suggestions bienvenues pour améliorer le bot
-
----
-
-Si vous souhaitez contribuer ou en apprendre davantage sur les fonctionnalités à venir, n’hésitez pas à explorer le reste du wiki !  
+- 🔍 Suggestions bienvenues pour améliorer le bot 
