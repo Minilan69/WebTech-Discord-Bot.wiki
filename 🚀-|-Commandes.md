@@ -3,7 +3,7 @@ Le bot **WebTech INSTITUTE** est conçu pour être intuitif et facile à utilise
 ---
 
 ## **📢 Annonces**  
-**Commande : `/annonce`**
+### **Commande : `/annonce`**
 - **Description :** Permet de diffuser une annonce importante
 - **Utilisation :**  
   ```  
@@ -11,7 +11,7 @@ Le bot **WebTech INSTITUTE** est conçu pour être intuitif et facile à utilise
   ```  
 
 ## **📝 Gestion des Pseudos**  
-**Commande : `/niveau`**
+### **Commande : `/niveau`**
 - **Description :** Applique un formatage standard aux pseudos
 - **Utilisation :**  
   ```  
@@ -21,21 +21,21 @@ Le bot **WebTech INSTITUTE** est conçu pour être intuitif et facile à utilise
     `/niveau @jean N1`
 
 ## **💡 Modération**  
-**Commande : `/clear`**  
+### **Commande : `/clear`**  
 - **Description :** Supprime les messages d’un salon 
 - **Utilisation :**  
   ```  
   /clear [Nombre de messages]  
   ```  
 
-**Commande : `/kick`**
+### **Commande : `/kick`**
 - **Description :** Expulse un membre du serveur 
 - **Utilisation :**  
   ```  
   /kick [@Membre] [Raison]  
   ```
 
-**Commande : `/ban`**
+### **Commande : `/ban`**
 - **Description :** Bannit un membre du serveur
 - **Utilisation :**  
   ```  
@@ -43,7 +43,7 @@ Le bot **WebTech INSTITUTE** est conçu pour être intuitif et facile à utilise
   ```  
  
 ## **🏓 Ping**  
-**Commande : `/ping` (pour tester le bot)**
+### **Commande : `/ping` (pour tester le bot)**
 - **Description :** Vérifie si le bot est actif
 - **Utilisation :**  
   ```  
