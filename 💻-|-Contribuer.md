@@ -12,30 +12,32 @@ En participant au développement du bot, tu peux :
 - Accède au [dépôt GitHub](https://github.com/Minilan69/WebTech-Discord-Bot)
 - Clique sur le bouton **Fork** pour créer une copie du projet dans ton propre compte 
 
-**2️⃣ Apporter tes modifications**  
-- Clone le dépôt forké sur ton ordinateur :  
-  ```bash  
-  git clone https://github.com/Minilan69/WebTech-Discord-Bot.git 
-  ```  
-- Crée une branche pour tes changements :  
-  ```bash  
-  git checkout -b ma-fonctionnalite  
-  ```  
-- Apporte les modifications nécessaires dans le code
+**2️⃣ Créer ton environnement**  
+- Clone le dépôt forké sur ton ordinateur
+- Crée une branche pour tes changements
 
-**3️⃣ Tester tes modifications**  
+**3️⃣ Configurer le `.gitignore`**  
+Pour s'assurer que les fichiers ignorés par le projet soient pris en compte correctement, exécute cette commande :  
+```bash
+git config --global core.excludesFile ".github/.gitignore"
+```
+
+**4️⃣ Préparer le fichier de configuration**  
+- Copie le fichier `config-exemple.json` en `config.json`
+- Ouvre le fichier `config.json` et remplace les valeurs par celles correspondant à ton environnement
+  > ⚠️ **Attention :** Ne partage jamais publiquement ton fichier `config.json` ou les infos qu'il contient ! 
+
+**5️⃣ Apporter tes modifications**  
+Apporte les modifications nécessaires dans le code
+
+**6️⃣ Tester tes modifications**  
 Avant de proposer tes changements, assure-toi qu’ils fonctionnent correctement et qu’ils n’introduisent pas de bugs
 
-**4️⃣ Proposer une Pull Request (PR)**  
-- Une fois tes modifications terminées, pousse-les sur GitHub :  
-  ```bash  
-  git add .  
-  git commit -m "Ajout de ma fonctionnalité"  
-  git push origin ma-fonctionnalite  
-  ```  
+**7️⃣ Proposer une Pull Request (PR)**  
+- Une fois tes modifications terminées, pousse-les sur GitHub
 - Va sur la page de ton fork sur GitHub et clique sur **Pull Request**
 
-**5️⃣ Discuter et collaborer**  
+**8️⃣ Discuter et collaborer**  
 Ton PR sera examiné, et des retours pourraient t’être donnés pour peaufiner ton code. Une fois validé, tes modifications seront intégrées au projet principal !  
 
 
@@ -45,9 +47,7 @@ Pour garantir un projet de qualité, voici quelques règles à suivre :
 2. Documente tes modifications dans le code si nécessaire
 3. Si tu ajoutes une fonctionnalité, explique-la clairement dans ta Pull Request
 
-
-
 ## **📬 Suggestions et idées**  
 Tu ne veux pas coder mais tu as une idée géniale ? Aucun problème !  
- 
+
 - Ouvre une **Issue** sur le dépôt GitHub pour détailler ton idée  
