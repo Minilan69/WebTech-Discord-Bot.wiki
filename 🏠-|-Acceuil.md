@@ -4,7 +4,7 @@ Bienvenue dans l’espace dédié à tout ce qui concerne le **Bot Discord WebTe
 Le Bot Discord WebTech INSTITUTE est un outil spécialement développé pour gérer, animer et améliorer l’organisation du serveur. Il permet une gestion efficace des membres, une diffusion rapide d’informations et bien plus encore
 
 > 🔧 **Langues utilisées** :  
-Le bot est conçu pour être utilisé en **français**, afin de répondre aux besoins des membres du serveur. Cependant, son **code est écrit en anglais**, dans l’objectif de respecter les standards professionnels et de se préparer aux attentes internationales de l’école.  
+Le bot est conçu pour être utilisé en **français**, afin de répondre aux besoins des membres du serveur. Cependant, son **code est écrit en anglais**, dans l’objectif de respecter les standards professionnels et de se préparer aux attentes internationales de l’école   
 
 ## 🔍 **À quoi sert ce wiki ?**  
 Ce wiki est là pour :  
