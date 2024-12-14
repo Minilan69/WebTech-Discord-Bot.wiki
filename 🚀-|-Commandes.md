@@ -17,8 +17,6 @@ Le bot **WebTech INSTITUTE** est conçu pour être intuitif et facile à utilise
   ```  
   /niveau [@Membre] [Niveau d'étude]  
   ```  
-  - **Exemple :**  
-    `/niveau @jean N1`
 
 ## **💡 Modération**  
 ### **Commande : `/clear`**  
