@@ -9,7 +9,7 @@ En participant au développement du bot, tu peux :
 ## **👣 Comment contribuer ?**  
 
 ### **1️⃣ Forker le projet**  
-- Accède au [[dépôt GitHub](https://github.com/Minilan69/WebTech-Discord-Bot)](https://github.com/Minilan69/WebTech-Discord-Bot)  
+- Accède au [dépôt GitHub](https://github.com/Minilan69/WebTech-Discord-Bot)
 - Clique sur le bouton **Fork** pour créer une copie du projet dans ton propre compte  
 
 ### **2️⃣ Créer ton environnement**  
