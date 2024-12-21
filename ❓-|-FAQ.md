@@ -1,7 +1,5 @@
 Bienvenue dans la FAQ du bot **WebTech INSTITUTE** ! Si tu as des questions sur son fonctionnement ou ses fonctionnalités, tu es au bon endroit.  
 
----
-
 ## **1️⃣ À quoi sert ce bot ?**  
 Le bot est conçu pour automatiser certaines tâches sur le serveur Discord **WebTech INSTITUTE**, comme l’envoi de messages de bienvenue, la gestion des annonces, ou encore le formatage des pseudos des membres
 
