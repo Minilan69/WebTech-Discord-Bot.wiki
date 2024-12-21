@@ -1,5 +1,5 @@
 Bienvenue sur la page dédiée aux fonctionnalités du bot Discord conçu pour le serveur **WebTech INSTITUTE** ! 🎉  
-Découvrez les outils et services qu’il propose pour améliorer l’organisation et l’expérience utilisateur sur le serveur
+Découvrez les outils et services qu’il propose pour améliorer l’organisation et l’expérience utilisateur sur le serveur.
 
 ## **👋 Messages de bienvenue**  
 Automatise l’envoi de messages de bienvenue personnalisés pour chaque nouvel arrivant  
