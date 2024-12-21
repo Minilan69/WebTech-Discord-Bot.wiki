@@ -1,6 +1,4 @@
-Le bot **WebTech INSTITUTE** est conçu pour être intuitif et facile à utiliser. Voici un guide des commandes disponibles et comment en tirer le meilleur parti
-
----
+Le bot **WebTech INSTITUTE** est conçu pour être intuitif et facile à utiliser. Voici un guide des commandes disponibles et comment en tirer le meilleur parti.
 
 ## **📢 Annonces**  
 ### **Commande : `/annonce`**
