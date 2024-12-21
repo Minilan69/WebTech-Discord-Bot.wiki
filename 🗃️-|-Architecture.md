@@ -7,7 +7,6 @@ L’architecture du bot est organisée en plusieurs dossiers et fichiers princip
 - **🎯 Objectif :** Simplifier l’ajout de nouvelles fonctionnalités et la gestion des commandes.  
 - **📌 Point central :** Chaque fonctionnalité est isolée dans un fichier ou dossier spécifique pour une meilleure lisibilité.  
 
-
 ## **📂 `assets` - Ressources visuelles**  
 Regroupe toutes les images utilisées par le bot
 
